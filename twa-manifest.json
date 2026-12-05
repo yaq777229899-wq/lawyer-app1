@@ -1,0 +1,19 @@
+{
+  "packageId": "net.byteq.court",
+  "host": "court.byteq.net",
+  "name": "دفتر المحامي",
+  "launcherName": "دفتر المحامي",
+  "display": "standalone",
+  "themeColor": "#FFFFFF",
+  "navigationColor": "#FFFFFF",
+  "backgroundColor": "#FFFFFF",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "signingKey": {
+    "path": "./app/release.keystore",
+    "alias": "twa_key"
+  },
+  "appVersionName": "1.0",
+  "appVersionCode": 1,
+  "fallbackType": "customtabs"
+}
