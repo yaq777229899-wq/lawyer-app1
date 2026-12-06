@@ -1,1 +1,2 @@
 -keep class com.google.androidbrowserhelper.trusted.** { *; }
+-keep class net.byteq.court.** { *; }
